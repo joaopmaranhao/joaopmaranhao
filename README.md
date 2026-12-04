@@ -31,15 +31,15 @@
     </tr>
     <tr>
       <td>⚙️ Software Engineering</td>
-      <td>🖥️ Low-level systems & computer architecture</td>
+      <td>🎮 Physics Simulations</td>
     </tr>
     <tr>
-      <td>🧠 Machine Learning & AI</td>
+      <td>🧠 AI & Machine Learning</td>
       <td>🏆 Competitive Programming</td>
     </tr>
     <tr>
-      <td>🎮 Physics simulations & computer graphics</td>
-      <td>🤖 Robotics</td>
+      <td>🖥️ Low-level Systems</td>
+      <td>⚡ Algorithms & Optimization</td>
     </tr>
   </table>
 </div>
