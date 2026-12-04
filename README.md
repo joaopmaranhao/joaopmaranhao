@@ -23,15 +23,25 @@
 </div>
 
 <div align="center">
-
-<h3>Interests</h3>
-
-⚙️ Software Engineering &nbsp;•&nbsp; 🧠 Machine Learning & AI &nbsp;•&nbsp; 🎮 Physics simulations & computer graphics
-
-<h3>Also adventuring myself with</h3>
-
-🖥️ Low-level systems & computer architecture &nbsp;•&nbsp; 🏆 Competitive Programming  &nbsp;•&nbsp; 🤖 Robotics
-
+  <h2>Interests</h2>
+  <table>
+    <tr>
+      <th>🎯 Focused on</th>
+      <th>🧭 Currently exploring</th>
+    </tr>
+    <tr>
+      <td>⚙️ Software Engineering</td>
+      <td>🖥️ Low-level systems & computer architecture</td>
+    </tr>
+    <tr>
+      <td>🧠 Machine Learning & AI</td>
+      <td>🏆 Competitive Programming</td>
+    </tr>
+    <tr>
+      <td>🎮 Physics simulations & computer graphics</td>
+      <td>🤖 Robotics</td>
+    </tr>
+  </table>
 </div>
 
 <br />
