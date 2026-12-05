@@ -19,7 +19,8 @@
 
 <div align="center">
   <h2>Stack</h2>
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,sklearn,postgres,vscode,git,github" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,sklearn,postgres,bash,vscode,git,github" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="48" alt="pandas" />
 </div>
 
 <div align="center">
